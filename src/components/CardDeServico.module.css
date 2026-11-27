@@ -1,0 +1,16 @@
+.imagem {
+    width: 280px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.card {
+    width: 400px;
+    max-width: 100%;
+    box-sizing: border-box;
+    margin: 50px;
+    font-size: 1rem;
+    border-radius: 30%;
+    justify-content: center;
+}
